@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title> Prachi Ramchandani| BCA Student &amp; Web Developer</title>
-<meta name="description" content="Portfolio of Prachi Ramchandani, a first-year BCA student at Dezyne École Collège, ajmer, building responsive websites with HTML5 and CSS3.">
+<title>Prachi Ramchandani| BCA Student &amp; Web Developer</title>
+<meta name="description" content="Portfolio of Aman Kumar, a first-year BCA student at Dezyne École Collège, Jaipur, building responsive websites with HTML5 and CSS3.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -250,6 +250,10 @@ h1 .line:nth-child(2) span { animation-delay: .4s; }
   background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14);
   border-radius: 24px 24px 24px 6px; padding: 26px;
   transition: transform .35s var(--ease), border-color .3s, background .3s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* line-height: 5; */
 }
 .skill:hover { transform: translateY(-8px); border-color: var(--marigold); background: rgba(255, 255, 255, .1); }
 .skill-head { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
@@ -277,8 +281,8 @@ h1 .line:nth-child(2) span { animation-delay: .4s; }
   transition: transform .4s var(--ease), box-shadow .4s var(--ease);
 }
 .card:nth-child(2), .card:nth-child(6),.card:nth-child(10) { --c: var(--turquoise); }
-.card:nth-child(3) ,.card:nth-child(7) ,.card:nth-child(11){ --c: var(--marigold); --ic: var(--ink); }
-.card:nth-child(4) , .card:nth-child(8){ --c: var(--ink); }
+.card:nth-child(3) ,.card:nth-child(7),.card:nth-child(11){ --c: var(--marigold); --ic: var(--ink); }
+.card:nth-child(4) ,.card:nth-child(8){ --c: var(--ink); }
 .card:hover { transform: translateY(-8px); box-shadow: 0 30px 50px -28px rgba(14, 27, 77, .5); }
 .card-top {
   position: relative; height: 128px; background-color: var(--c);
@@ -430,12 +434,67 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
 <section class="hero" id="home">
   <div class="wrap hero-grid">
     <div>
-      <p class="college"><i class="fas fa-graduation-cap"></i> Dezyne École Collège, ajmer</p>
+      <p class="college"><i class="fas fa-graduation-cap"></i> Dezyne École Collège, Ajmer</p>
       <h1 aria-label="Prachi Ramchandani">
         <span class="line" aria-hidden="true"><span>Prachi</span></span>
         <span class="line" aria-hidden="true"><span>Ramchandani</span></span>
       </h1>
       <p class="role">BCA first-year · Web Developer</p>
+      <p class="intro">I’m learning to build responsive websites with HTML5 and CSS3. Browse my assignments, check my skills, and get in touch.</p>
+      <div class="actions">
+        <a class="btn primary" href="#assignments"><i class="fas fa-folder-open"></i> View assignments</a>
+        <a class="btn ghost" href="#contact"><i class="fas fa-envelope"></i> Contact me</a>
+      </div>
+      <div class="socials">
+        <a href="tel:+919351043123" aria-label="Call Prachi"><i class="fas fa-phone"></i></a>
+        <a href="https://wa.me/919351043123" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="mailto:prachiramchandani001@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/prachiramchandani001-cl" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/prachi-ramchandani-6b4a72425" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+
+    <div class="arch-wrap">
+      <div class="ring"></div>
+      <div class="sun"></div>
+      <!-- Swap this link for your own photo -->
+      <div class="arch">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+             alt="Laptop showing lines of code on a desk" width="900" height="1125">
+      </div>
+      <div class="chip one"><i class="fab fa-html5"></i> HTML5</div>
+      <div class="chip two"><i class="fab fa-css3-alt"></i> CSS3</div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills ticker (the second group repeats the first for a seamless loop) -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <div class="ticker-group">
+      <span>HTML5</span><span>CSS3</span><span>Basic Computer</span><span>Canva</span><span>C Programming</span><span>Git &amp; GitHub</span>
+    </div>
+    <div class="ticker-group">
+      <span>HTML5</span><span>CSS3</span><span>Basic Computer</span><span>Canva</span><span>C Programming</span><span>Git &amp; GitHub</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo">
+      <div class="arch-wrap">
+        <div class="arch">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+               alt="Students studying together with laptops" width="800" height="1000" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <div class="about-text">
+      <h2 class="title">Learning to build for the web</h2>
+      <p>Hello! I’m <strong>Aman Kumar</strong>, a first-year BCA student at Dezyne École Collège. I’m passionate about web development and have been learning HTML5 and CSS3 to build modern, responsive websites.</p>
 
       <div class="college-note">
         <i class="fas fa-school"></i>
@@ -473,15 +532,15 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
         <!-- <div class="meter"><div class="track"><div class="fill" style="--w:90%"></div></div><span class="pct">90%</span></div> -->
       </article>
       <article class="skill">
-        <div class="skill-head"><i class="fab fa-js" style="color:#FFD43B"></i><div><h3>JavaScript</h3><p class="level">Intermediate</p></div></div>
+        <div class="skill-head"><i class="fab fa-windows" style="color:#FFD43B"></i><div><h3>Basic Computer</h3><p class="level">Intermediate</p></div></div>
         <!-- <div class="meter"><div class="track"><div class="fill" style="--w:70%"></div></div><span class="pct">70%</span></div> -->
       </article>
       <article class="skill">
-        <div class="skill-head"><i class="fas fa-mobile-alt" style="color:#2DD4CF"></i><div><h3>Responsive Design</h3><p class="level">Advanced</p></div></div>
+        <div class="skill-head"><i class="fas fa-file-code" style="color:#2DD4CF"></i><div><h3>C Programming</h3><p class="level">Advanced</p></div></div>
         <!-- <div class="meter"><div class="track"><div class="fill" style="--w:85%"></div></div><span class="pct">85%</span></div> -->
       </article>
       <article class="skill">
-        <div class="skill-head"><i class="fas fa-layer-group" style="color:var(--marigold)"></i><div><h3>Flexbox &amp; Grid</h3><p class="level">Advanced</p></div></div>
+        <div class="skill-head"><i class="fas fa-paintbrush" style="color:var(--marigold)"></i><div><h3>Canva</h3><p class="level">Advanced</p></div></div>
         <!-- <div class="meter"><div class="track"><div class="fill" style="--w:88%"></div></div><span class="pct">88%</span></div> -->
       </article>
       <article class="skill">
@@ -492,7 +551,7 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
   </div>
 </section>
 
-    <!-- ============ ASSIGNMENTS ============ -->
+<!-- ============ ASSIGNMENTS ============ -->
 <section class="section" id="assignments">
   <div class="wrap">
     <h2 class="title">My assignments</h2>
@@ -512,7 +571,7 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
             <li>Added internal and external links</li>
           </ul>
         </div>
-      </a>
+        </a>
       </article>
 
       <article class="card">
@@ -532,7 +591,7 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
       </article>
 
       <article class="card">
-        <a href="assignment/flex-box.html">
+        <a href="assignment/Dyanmic Gallery.html">
         <div class="card-top"><div class="card-icon"><i class="fas fa-images"></i></div></div>
         <div class="card-body">
           <h3>Image Gallery</h3>
@@ -548,10 +607,10 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
       </article>
 
       <article class="card">
-        <a href="assignment/Dyanmic Gallery.html">
+        <a href="assignment/flex-box.html">
         <div class="card-top"><div class="card-icon"><i class="fas fa-mobile-alt"></i></div></div>
         <div class="card-body">
-          <h3>Responsive Design</h3>
+          <h3>Flex Box</h3>
           <p class="task"><strong>Task:</strong> Build a mobile-first responsive website.</p>
           <ul class="ticks">
             <li>Used media queries for breakpoints</li>
@@ -563,8 +622,88 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
         </a>
       </article>
 
-<article class="card">
-  <a href="assignment/extra.html">
+      <article class="card">
+        <a href="assignment/extra.html">
+        <div class="card-top"><div class="card-icon"><i class="fas fa-mobile-alt"></i></div></div>
+        <div class="card-body">
+          <h3>Profile Card</h3>
+          <p class="task"><strong>Task:</strong> Build a mobile-first responsive website.</p>
+          <ul class="ticks">
+            <li>Used media queries for breakpoints</li>
+            <li>Flexbox for flexible layouts</li>
+            <li>Tested on multiple screen sizes</li>
+            <li>Optimized for mobile and desktop</li>
+          </ul>
+        </div>
+        </a>
+      </article>
+
+      <article class="card">
+        <a href="assignment/home.html">
+        <div class="card-top"><div class="card-icon"><i class="fas fa-mobile-alt"></i></div></div>
+        <div class="card-body">
+          <h3>Navigation Bar</h3>
+          <p class="task"><strong>Task:</strong> Build a mobile-first responsive website.</p>
+          <ul class="ticks">
+            <li>Used media queries for breakpoints</li>
+            <li>Flexbox for flexible layouts</li>
+            <li>Tested on multiple screen sizes</li>
+            <li>Optimized for mobile and desktop</li>
+          </ul>
+        </div>
+        </a>
+      </article>
+
+      <article class="card">
+        <a href="assignment/iframe.html">
+        <div class="card-top"><div class="card-icon"><i class="fas fa-mobile-alt"></i></div></div>
+        <div class="card-body">
+          <h3>Iframe</h3>
+          <p class="task"><strong>Task:</strong> Build a mobile-first responsive website.</p>
+          <ul class="ticks">
+            <li>Used media queries for breakpoints</li>
+            <li>Flexbox for flexible layouts</li>
+            <li>Tested on multiple screen sizes</li>
+            <li>Optimized for mobile and desktop</li>
+          </ul>
+        </div>
+        </a>
+      </article>
+
+      <article class="card">
+        <a href="assignment/table.html">
+        <div class="card-top"><div class="card-icon"><i class="fas fa-mobile-alt"></i></div></div>
+        <div class="card-body">
+          <h3>Table</h3>
+          <p class="task"><strong>Task:</strong> Build a mobile-first responsive website.</p>
+          <ul class="ticks">
+            <li>Used media queries for breakpoints</li>
+            <li>Flexbox for flexible layouts</li>
+            <li>Tested on multiple screen sizes</li>
+            <li>Optimized for mobile and desktop</li>
+          </ul>
+        </div>
+        </a>
+      </article>
+
+      <article class="card">
+        <a href="assignment/box.html">
+        <div class="card-top"><div class="card-icon"><i class="fas fa-mobile-alt"></i></div></div>
+        <div class="card-body">
+          <h3>Box Plotting</h3>
+          <p class="task"><strong>Task:</strong> Build a mobile-first responsive website.</p>
+          <ul class="ticks">
+            <li>Used media queries for breakpoints</li>
+            <li>Flexbox for flexible layouts</li>
+            <li>Tested on multiple screen sizes</li>
+            <li>Optimized for mobile and desktop</li>
+          </ul>
+        </div>
+        </a>
+      </article>
+
+      <article class="card">
+        <a href="assignment/login.html">
         <div class="card-top"><div class="card-icon"><i class="fas fa-keyboard"></i></div></div>
         <div class="card-body">
           <h3>HTML Forms</h3>
@@ -580,93 +719,16 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
       </article>
 
       <article class="card">
-        <a href="assignment/home.html">
+        <a href="assignment/animation.html">
         <div class="card-top"><div class="card-icon"><i class="fas fa-film"></i></div></div>
         <div class="card-body">
-          <h3>Media &amp; Animation</h3>
+          <h3>Animation</h3>
           <p class="task"><strong>Task:</strong> Embed media and create CSS animations.</p>
           <ul class="ticks">
             <li>Embedded audio and video elements</li>
             <li>Created keyframe animations</li>
             <li>Used transition and transform effects</li>
             <li>Built loading spinner animation</li>
-          </ul>
-        </div>
-        </a>
-      </article>
-
-       <article class="card">
-        <a href="assignment/iframe.html">
-        <div class="card-top"><div class="card-icon"><i class="fas fa-file-code"></i></div></div>
-        <div class="card-body">
-          <h3>HTML Basics</h3>
-          <p class="task"><strong>Task:</strong> Create a structured web page using semantic HTML5 tags.</p>
-          <ul class="ticks">
-            <li>Used proper document structure</li>
-            <li>Implemented all heading levels</li>
-            <li>Created meaningful lists and content</li>
-            <li>Added internal and external links</li>
-          </ul>
-        </div>
-        </a>
-      </article>
-
-       <article class="card">
-        <a href="assignment/table.html">
-        <div class="card-top"><div class="card-icon"><i class="fas fa-file-code"></i></div></div>
-        <div class="card-body">
-          <h3>HTML Basics</h3>
-          <p class="task"><strong>Task:</strong> Create a structured web page using semantic HTML5 tags.</p>
-          <ul class="ticks">
-            <li>Used proper document structure</li>
-            <li>Implemented all heading levels</li>
-            <li>Created meaningful lists and content</li>
-            <li>Added internal and external links</li>
-          </ul>
-        </div></a>
-      </article>
-
-       <article class="card">
-        <a href="assignment/box.html">
-        <div class="card-top"><div class="card-icon"><i class="fas fa-file-code"></i></div></div>
-        <div class="card-body">
-          <h3>HTML Basics</h3>
-          <p class="task"><strong>Task:</strong> Create a structured web page using semantic HTML5 tags.</p>
-          <ul class="ticks">
-            <li>Used proper document structure</li>
-            <li>Implemented all heading levels</li>
-            <li>Created meaningful lists and content</li>
-            <li>Added internal and external links</li>
-          </ul>
-        </div></a>
-      </article>
-
-       <article class="card">
-        <a href="assignment/login.html">
-        <div class="card-top"><div class="card-icon"><i class="fas fa-file-code"></i></div></div>
-        <div class="card-body">
-          <h3>HTML Basics</h3>
-          <p class="task"><strong>Task:</strong> Create a structured web page using semantic HTML5 tags.</p>
-          <ul class="ticks">
-            <li>Used proper document structure</li>
-            <li>Implemented all heading levels</li>
-            <li>Created meaningful lists and content</li>
-            <li>Added internal and external links</li>
-          </ul>
-        </div></a>
-      </article>
-
-       <article class="card">
-        <a href="assignment/animation.html">
-        <div class="card-top"><div class="card-icon"><i class="fas fa-file-code"></i></div></div>
-        <div class="card-body">
-          <h3>HTML Basics</h3>
-          <p class="task"><strong>Task:</strong> Create a structured web page using semantic HTML5 tags.</p>
-          <ul class="ticks">
-            <li>Used proper document structure</li>
-            <li>Implemented all heading levels</li>
-            <li>Created meaningful lists and content</li>
-            <li>Added internal and external links</li>
           </ul>
         </div>
         </a>
@@ -684,7 +746,7 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
            alt="Hawa Mahal in Jaipur" width="1600" height="700" loading="lazy">
       <div class="banner-text">
         <h2 class="title">Contact me</h2>
-        <p>Based in Jaipur, Rajasthan. Call, message, or send a note.</p>
+        <p>Based in ajmer, Rajasthan. Call, message, or send a note.</p>
       </div>
     </div>
 
@@ -694,29 +756,29 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
         <ul class="info">
           <li>
             <span class="ico"><i class="fas fa-phone"></i></span>
-            <div><small>Phone</small><a href="tel:+919351043123">+91 9351043123</a></div>
+            <div><small>Phone</small><a href="tel:+919351043123">+91935......</a></div>
           </li>
           <li>
             <span class="ico"><i class="fas fa-envelope"></i></span>
-            <div><small>Email</small><a href="mailto:prachi.ramchandani001@gmail.com">prachi.ramchandani001@gmail.com</a></div>
-        </li>
+            <div><small>Email</small><a href="mailto:prachiramchandani001@gmail.com">aman.kumar@student.edu</a></div>
+          </li>
           <li>
             <span class="ico"><i class="fab fa-whatsapp"></i></span>
-            <div><small>WhatsApp</small><a href="https://wa.me/+919351043123">Message on WhatsApp</a></div>
+            <div><small>WhatsApp</small><a href="https://wa.me/919351043123">Message on WhatsApp</a></div>
           </li>
           <li>
             <span class="ico"><i class="fas fa-map-marker-alt"></i></span>
-            <div><small>Address</small><b>ajmer, Rajasthan, India</b></div>
+            <div><small>Address</small><b>Ajmer, Rajasthan, India</b></div>
           </li>
           <li>
             <span class="ico"><i class="fas fa-graduation-cap"></i></span>
-            <div><small>College</small><b>Dezyne École Collège, ajmer</b></div>
+            <div><small>College</small><b>Dezyne École Collège, Ajmer</b></div>
           </li>
-    </ul>
+        </ul>
       </div>
 
       <!-- No JavaScript: the form opens the visitor's email app with the message filled in -->
-      <form class="form" action="mailto:prachi.ramchandani001@gmail.com" method="post" enctype="text/plain">
+      <form class="form" action="mailto:prachiramchandani001@gmail.com" method="post" enctype="text/plain">
         <h3>Send me a message</h3>
         <div class="field">
           <label for="name">Full name</label>
@@ -744,7 +806,7 @@ footer p + p { margin-top: 4px; color: rgba(255, 255, 255, .55); }
 </main>
 
 <footer>
-  <p>&copy; 2026 Prachi Ramchandani | Student Portfolio | Dezyne École Collège</p>
+  <p>&copy; 2025 Prachi Ramchandani| Student Portfolio | Dezyne École Collège</p>
   <p>BCA First Year | HTML5 &amp; CSS3 Assignment Project</p>
 </footer>
 
